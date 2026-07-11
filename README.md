@@ -1,4 +1,5 @@
-# CRATE — Sprint SPA
+# CRATE — Sprint
+
 
 React + react-router-dom storefront built against `https://dummyjson.com/products`.
 
