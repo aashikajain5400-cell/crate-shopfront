@@ -62,9 +62,3 @@ src/
 ```
 
 ## Latest visual pass
-
-Neo-brutalist: cream background, thick black borders, hard offset shadows
-(no blur), sharp corners, coral/lime accents. Also added a "Why shop with
-CRATE" feature strip on the homepage (free shipping threshold, guest
-checkout, cart persistence, curated stock) and a real product photo in the
-hero art panel instead of a decorative gradient.
